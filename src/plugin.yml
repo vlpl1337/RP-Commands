@@ -1,0 +1,16 @@
+name: RP-Commands
+version: 1.0.0
+author: DarkPhantom1337
+description: RP Commands
+main: ua.darkphantom1337.rp_commands.Main
+commands:
+  me:
+    aliases: [gme]
+  do:
+    aliases: [gdo]
+  try:
+    aliases: [gtry]
+  roll:
+    aliases: [groll]
+  todo:
+    aliases: [gtodo]
